@@ -1,0 +1,16 @@
+form{
+    text-align: center;
+    background-color: aqua;
+    padding: 200px;
+    margin: 100px;
+    border: darkorchid   9px   solid;
+    
+}
+input :focus{
+    outline:  green  8px  solid;
+    outline-offset: 7px ;
+
+
+}
+
+
